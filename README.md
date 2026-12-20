@@ -1,6 +1,6 @@
 # SIR-covid-vn
 
-Dự án phân tích, mô phỏng dịch COVID-19 tại Việt Nam bằng mô hình **SIR-F**, mặt phẳng **S-R** (thông qua `CovsirPhy 2.24.0`) và phát hiện điểm chuyển pha (**Change Point Detection** với `Log-I + PELT-CLinear`, `CUSUM`, v.v.).
+Dự án mô phỏng, phân tích mô hình SIRF và kết hợp với dữ liệu covid-19 tại Việt Nam. Tài liệu tham khảo chính và dữ liệu có tại nootebook Kaggle [COVID-19 data with SIR model](https://www.kaggle.com/code/lisphilar/covid-19-data-with-sir-model) và thư viện [covsirphy](https://pypi.org/project/covsirphy/). Riêng phần thống kê CUSUM do nhóm tự tìm hiểu và không có trong thư viện.
 
 ## Cấu trúc thư mục
 
