@@ -1,0 +1,6 @@
+report/Images/
+*.tex
+*.bib
+*Zone*
+*.sty
+*/.covsirphy*
